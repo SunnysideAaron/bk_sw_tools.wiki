@@ -11,3 +11,6 @@ Setup virtual environment
 `venv\Scripts\activate.bat`
 
 `pip install -r requirements.txt`
+
+`pip install --index-url https://test.pypi.org/simple/ -r requirements.txt`
+
