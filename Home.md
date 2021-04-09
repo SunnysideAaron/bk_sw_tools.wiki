@@ -10,6 +10,8 @@
 
 [[Reports|Reports]]
 
+[[Database Dump to Excel|Database Dump to Excel]]
+
 [[Changelog|Changelog]]
 
 ### Sources
