@@ -1,7 +1,8 @@
 These should be covered by the installation. Repeat any of these as needed to update specific data / tables.
 
 ## lookup tables
-`python bk_db_tools.py --importcsv input/csv/lookup_tables`
+`py bk_db_tools.py --ic input/csv/lookup_tables`
+`py bk_db_tools.py --ic input/csv/lookup_tables/lt_artifacts.csv`
 
 ## other sql scripts
 `python bk_db_tools.py --executesql input/sql`
