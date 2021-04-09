@@ -12,5 +12,4 @@ Setup virtual environment
 
 `pip install -r requirements.txt`
 
-`pip install --index-url https://test.pypi.org/simple/ -r requirements.txt`
 
