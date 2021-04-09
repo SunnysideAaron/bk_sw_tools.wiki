@@ -21,3 +21,12 @@ These should be covered by the installation. Repeat any of these as needed to up
 
 ## [SWEX](https://github.com/Xzandro/sw-exporter) data
 See [[Installation|SummoneRs-War:-Installation]] for how to update.
+
+## BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+
+## Script Execution
+Loads a python file/class and calls the run_script() method. Useful to reuse code / connections already included with bk_db_tools.
+
+Example call:
+ 
+`python bk_db_tools.py --script input/swex/import_swex.py`
