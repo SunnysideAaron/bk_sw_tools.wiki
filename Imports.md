@@ -30,3 +30,16 @@ Loads a python file/class and calls the run_script() method. Useful to reuse cod
 Example call:
  
 `python bk_db_tools.py --script input/swex/import_swex.py`
+
+
+
+## SqlFileExecuter class
+loads a .sql file and runs the statements on the database. End statements with ";" to include multiple statements in the same file. SELECT statements export results to a xlsx (default) or csv file.
+
+Example calls:
+ 
+`python bk_db_tools.py --executesql input/sql/bdt_unit_priority.sql`
+
+`python bk_db_tools.py --executesql output/sql/broken_sets.sql`
+
+`python bk_db_tools.py --executesql output/sql/broken_sets.sql csv`
