@@ -43,3 +43,72 @@ Example calls:
 `python bk_db_tools.py --executesql output/sql/broken_sets.sql`
 
 `python bk_db_tools.py --executesql output/sql/broken_sets.sql csv`
+
+
+## xlsx Importer
+Works very similar to the [csv Importer](#csv-Importer) except:
+* works on .xlsx files
+* table names come from sheet names
+* sheets that end in "_ignore" are ignored and do not create a table.
+* columns that end in "_ignore" are ignored and do not create a table column.
+
+Example call:
+ 
+`python bk_db_tools.py --importxlsx input/settings_other.xlsx`
+
+## xlsx Data Replace
+A special script that replaces data in specific cells of a .xlsx file of the same name. Useful to create workbooks with formulas formating etc and overwrite the data from the database as needed. **[Warning about openpyxl limitations](#Warning-about-openpyxl-limitations)**
+* lastRow is optional. If excluded, any remaining cells in row with data is deleted before being overwritten.
+* lastColumn is optional. If excluded, columns deleted is determined by select statement.
+* multiple sheets can be updated from the same file.
+
+example file:
+
+    from src.xlsx_data_replace import XlsxDataReplace
+    
+    class RuneManagement(XlsxDataReplace):
+        dataSets = [
+            {
+                'sheetName':'inventory',
+                'firstColumn':1,
+                'firstRow':10,
+                'lastRow':15,
+                'sql':"""
+                select sxr.slot_no
+                , count(sxr.rune_id) as 'count'
+                from swex_runes sxr 
+                where sxr.occupied_id = 0
+                and sxr.upgrade_curr >= 3
+                group by sxr.slot_no
+                order by sxr.slot_no;
+                """
+            },
+        ]
+
+Example call:
+ 
+`python bk_db_tools.py -s output/xlsx_reports/rune_management.py`
+
+## xlsx Dump
+Dumps tables and views data out to a data dump xlsx file as separate sheets. Useful if users just want all the data in spreadsheet form. It's not recommended that users edit the dump file directly. They can reference it from their own sheets. Or copy the data manually. **[Warning about openpyxl limitations](#Warning-about-openpyxl-limitations)**
+
+Example calls:
+ 
+`python bk_db_tools.py --xlsxdump lt_unit_style`
+* Dumps the lt_unit_style table.
+
+`python bk_db_tools.py --xlsxdump lt_%`
+* Dumps all tables and views that start with "lt_".
+
+`python bk_db_tools.py --xlsxdump %`
+* Dumps all tables and views.
+
+## Additional Tools / Examples
+### Importing from an API
+Example file: summoners_war_0_1_0/input/swex/import_swarfarm.py
+
+### Importing a JSON File
+Example file: summoners_war_0_1_0/input/swex/import_swex.py
+
+### Creating a web page
+Creating websites are at the moment outside the scope of bk_db_tools. Occasionally spreadsheets just might not be the right tool for the job. See (FILL IN LINK WHEN CREATED) as an example of creating a very basic site using [Bottle](https://bottlepy.org/docs/dev/).
