@@ -1,3 +1,4 @@
+## CORE
 1. Install Python.
     - As of 2021-02-23 bk_db_tools was written using Python 3.9.2. Other versions of 3.x probably work fine but haven't yet been tested.
 1. [Download](https://github.com/SunnysideAaron/bk_sw_tools/releases) and install into your directory of choice.
@@ -7,12 +8,11 @@
     1. `py -m venv venv`
     1. `venv\Scripts\activate.bat`
     1. `pip install -r requirements.txt`
+1. Verify installation
+    1. short syntax: `py bk_sw_tools.py -h`
+    1. long syntax: `python bk_sw_tools.py --help`
 
 
-
-1. [Download](https://github.com/SunnysideAaron/bkdt_summoners_war/releases)
-2. Load initial data into the db.
-    - `python bk_db_tools.py --`
 3. Load your [SWEX](https://github.com/Xzandro/sw-exporter) data into the database
     1. There are several different ways to get this file. Here are guides that you might find helpful:
         - [Reddit post about using BlueStacks to get SWEX](https://www.reddit.com/r/summonerswar/comments/lsiyr5/update_to_using_swex_with_bluestacks_to_get_json/)
