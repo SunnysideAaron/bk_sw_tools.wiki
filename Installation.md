@@ -13,7 +13,7 @@
     1. long syntax: `python bk_sw_tools.py --help`
 
 ## SWEX
-Most reports will need your SWEX data imported into the database. 
+Most reports will need your SWEX data imported into the database. If you are already using the rune optimizer follow the same steps.
 
 1. There are several different ways to get this file. Here are guides that you might find helpful:
     - [Reddit post about using BlueStacks to get SWEX](https://www.reddit.com/r/summonerswar/comments/lsiyr5/update_to_using_swex_with_bluestacks_to_get_json/)
