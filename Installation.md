@@ -1,15 +1,12 @@
-
-
-install
-python
-pip
-
-Setup virtual environment
-`py -m venv venv`
-
-`venv\Scripts\activate.bat`
-
-`pip install -r requirements.txt`
+1. Install Python.
+    - As of 2021-02-23 bk_db_tools was written using Python 3.9.2. Other versions of 3.x probably work fine but haven't yet been tested.
+1. [Download](https://github.com/SunnysideAaron/bk_sw_tools/releases) and install into your directory of choice.
+1. Create and setup virtual environment
+    1. Open Command Prompt and navigate to the installed folder.
+        1. `cd INSTALL_PATH\bk_sw_tools`
+    1. `py -m venv venv`
+    1. `venv\Scripts\activate.bat`
+    1. `pip install -r requirements.txt`
 
 
 
