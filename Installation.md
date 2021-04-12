@@ -48,3 +48,11 @@ BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
 4. In your command prompt navigate to the directory you installed bk_db_tools
 5. Verify installation.
     - Run command: ````C:\path\to\bk_db_tools-[version]>python bk_db_tools.py --help````
+
+## Additional Tools
+1. A spreadsheet tool is required. Some options:
+    - Microsoft Excel
+    - [OpenOffice](https://www.openoffice.org/)
+    - Google Sheets is not recommended. Google Sheets is awesome but gives up the ghost on large data sets.
+2. If you are a developer then you'll want a SQL editor. Personally I like [DB Browser for SQLite](https://sqlitebrowser.org/)
+    - As of 2021-03 bk_db_tools is setup to work with SQLite but could be easily setup to work with any db. 
