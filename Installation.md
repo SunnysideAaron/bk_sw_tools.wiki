@@ -26,3 +26,25 @@ Setup virtual environment
     3. `python bk_db_tools.py --script input/import_swex.py`
     4. Repeat this step when ever you want updated SWEX data.
 4. You should now have a database with all kinds of wonderful data to play with! Different reports / functions are available. Perhaps start with [[Raw SQL Reports|SummoneRs-War:-Reports#raw-sql-reports]]
+
+
+
+BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+
+
+
+1. Install Python
+    - As of 2021-02-23 bk_db_tools was written using Python 3.9.2. Other versions of 3.x probably work fine but haven't yet been tested.
+2. Unzip bk_db_tools to your directory of choice.
+    - Windows example: C:\Program Files\bk_db_tools-[version]
+    - Mac example: ?
+    - Linux example: ?
+3. Install dependencies
+    1. Open your command prompt
+    2. Run command: ````pip install openpyxl````
+        - used for reading and writing .xlsx files from python.
+    3. Run command: ````pip install bottle````
+        - optional, may be used as a website framework.
+4. In your command prompt navigate to the directory you installed bk_db_tools
+5. Verify installation.
+    - Run command: ````C:\path\to\bk_db_tools-[version]>python bk_db_tools.py --help````
