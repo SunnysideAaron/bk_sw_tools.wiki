@@ -23,4 +23,4 @@ Most of reports will need your SWEX data imported into the database.
 1. Place your SWEX file into the `bk_sw_tools-[version]\input` directory
 1. `python bk_sw_tools.py --script input/import_swex.py`
 
-Repeat this step when ever you want updated SWEX data. You should now have a database with all kinds of wonderful data to play with! Different reports / functions are available. Perhaps start with [[Raw SQL Reports|SummoneRs-War:-Reports#raw-sql-reports]]
+Repeat this step when ever you want updated SWEX data. You should now have a database with all kinds of wonderful data to play with! Perhaps start with [[Raw SQL Reports|SummoneRs-War:-Reports#raw-sql-reports]]
