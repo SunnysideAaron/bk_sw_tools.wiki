@@ -15,7 +15,7 @@
 [[Changelog|Changelog]]
 
 ### Sources
-The SummoneRs War module is a labor of love. It was a lot of work in it's own right, but builds heavily on the ideas and work of others. They are not affiliated with this project but please support them in any appropriate way.
+The SummoneRs War module is a labor of love. It was a lot of work in it's own right, but builds heavily on the ideas and work of others. They are not affiliated with this project. Please support them in any appropriate way.
 - [ArchonMal](https://old.reddit.com/user/ArchonMal)
 - [Seiishizo](https://www.youtube.com/channel/UCU1mNoQ2Uy3xH2r8du_-Gvg)
 - [SWARFARM](https://swarfarm.com/)
