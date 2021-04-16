@@ -24,3 +24,6 @@ Most reports will need your SWEX data imported into the database. If you are alr
 1. `python bk_sw_tools.py --script input/import_swex.py`
 
 Repeat this step when ever you want updated SWEX data. You should now have a database with all kinds of wonderful data to play with! Perhaps start with [[Raw SQL Reports|reports#raw-sql-reports]]
+
+## Launching
+You will need to activate the virtual environment any time you want to use bk_sw_tools. `venv\Scripts\activate.bat`
