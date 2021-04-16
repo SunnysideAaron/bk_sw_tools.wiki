@@ -103,7 +103,7 @@ Have you ever wanted to compare a tier list against your own unit box? A couple 
 - [Guild PVP Tier List! by Xennial Gaming](https://www.youtube.com/watch?app=desktop&v=j8pk-kRZ21k)
 - [RTA TIERLIST! Season 16 by Seiishizo](https://www.youtube.com/watch?v=HZ2P_oOrXHk)
 
-Run `python bk_sw_tools.py --executesql output/sql/tier_list_monster_box.sql` to generate a report.
+Run `python bk_sw_tools.py --executesql output/sql/tier_list_monster_box.sql` to generate report: `\bk_sw_tools-[version]\output\settings\tier_list_monster_box.xlsx`
 
 Adding new tier lists is easy and works similar to other [[settings|settings]].
 1. In `\bk_sw_tools-[version]\input\settings\s_tier_list.xlsx`
