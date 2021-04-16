@@ -2,7 +2,7 @@ If you aren't comfortable working with python / sql you can dump tables and view
 
 * All tables and views 
     * `python bk_sw_tools.py --xlsxdump %`
-* All tables and views starting with "lt_"
+* All tables and views starting with lt_
     * `python bk_sw_tools.py --xlsxdump lt_%`
-* A specific table named "s_player_unit"
+* A specific table named s_player_unit
     * `python bk_sw_tools.py --xlsxdump s_player_unit`
