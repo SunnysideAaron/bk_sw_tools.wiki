@@ -9,9 +9,9 @@
 ## Raw SQL Reports
 The fastest way to get custom data pulls out of the database. Write a sql query, run a command, then get a spreadsheet file. 
 
-* `python bk_db_tools.py --executesql output/sql/broken_sets.sql`
+* `python bk_sw_tools.py --executesql output/sql/broken_sets.sql`
     - Run 1 report.
-* `python bk_db_tools.py --executesql output/sql/`
+* `python bk_sw_tools.py --executesql output/sql/`
     - Run all reports. Wait till you've set your initial [[settings|SummoneRs War: Settings]] to run this.
 
 Don't worry if you don't know how to write sql. Several have already been written:
@@ -29,7 +29,7 @@ Don't worry if you don't know how to write sql. Several have already been writte
 Use this workbook to help manage your rune collection.
 
 1. After updating your SWEX data
-2. Run `python bk_db_tools.py --script output/xlsx_reports/rune_management.py` to populate with your runes
+2. Run `python bk_sw_tools.py --script output/xlsx_reports/rune_management.py` to populate with your runes
 3. Open `\bkdt_summoners_war\output\xlsx_reports\rune_management.xlsx`
 
 Three Sheets are included: [inventory](#inventory-sheet), [quality](#quality-sheet), and [gem grind](#gem-grind-sheet)
