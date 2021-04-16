@@ -32,7 +32,7 @@ Use this workbook to help manage your rune collection.
 2. Run `python bk_sw_tools.py --script output/xlsx_reports/rune_management.py` to populate with your runes
 3. Open `\bk_sw_tools-[version]\output\xlsx_reports\rune_management.xlsx`
 
-Three Sheets are included: [inventory](#inventory-sheet), [quality](#quality-sheet), and [gem grind](#gem-grind-sheet)
+Three sheets are included: [inventory](#inventory-sheet), [quality](#quality-sheet), and [gem grind](#gem-grind-sheet)
 
 ### inventory sheet
 The inventory sheet is self explanatory. A quick little calculator can help you determine how many runes per slot, set, or set and slot to save. The other boxes will show you what kinds of runes you are using and where to either delete extras or focus on rolling more.
