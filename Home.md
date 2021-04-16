@@ -4,11 +4,11 @@
 
 [[Installation|Installation]]
 
-[[Imports|Imports]]
+[[Reports|Reports]]
 
 [[Settings|Settings]]
 
-[[Reports|Reports]]
+[[Imports|Imports]]
 
 [[Database Dump to Excel|Database Dump to Excel]]
 
