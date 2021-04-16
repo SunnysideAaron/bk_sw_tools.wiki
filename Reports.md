@@ -30,7 +30,7 @@ Use this workbook to help manage your rune collection.
 
 1. After updating your SWEX data
 2. Run `python bk_sw_tools.py --script output/xlsx_reports/rune_management.py` to populate with your runes
-3. Open `\bkdt_summoners_war\output\xlsx_reports\rune_management.xlsx`
+3. Open `\bk_sw_tools-[version]\output\xlsx_reports\rune_management.xlsx`
 
 Three Sheets are included: [inventory](#inventory-sheet), [quality](#quality-sheet), and [gem grind](#gem-grind-sheet)
 
