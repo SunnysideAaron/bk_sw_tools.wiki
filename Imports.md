@@ -1,4 +1,4 @@
-Most imports are done pre release for convenience to users during installation. Repeat any of these as needed to update specific data / tables.
+Most imports are done pre release to make installation more convenient. Repeat any of these as needed to update specific data / tables.
 
 ## Table of Contents  
 * [Lookup tables](#lookup-tables)
