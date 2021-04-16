@@ -4,7 +4,7 @@ Most imports are done pre release to give a initial data in the db. Repeat any o
 * [Lookup tables](#lookup-tables)
 * [Other sql scripts](#Other-sql-scripts)
 * [SWARFARM data](#SWARFARM-data)
-* [SWEXdata](#SWEX-data)
+* [SWEX data](#SWEX-data)
 
 ## Lookup tables
 - all
