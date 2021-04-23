@@ -8,9 +8,9 @@ Most imports are done pre release to make installation more convenient. Repeat a
 
 ## Lookup tables
 - all
-  - `py bk_sw_tools.py --ic input/csv/lookup_tables`
+  - `py bk_sw_tools.py -ic input/csv/lookup_tables`
 - 1 file example
-  - `py bk_sw_tools.py --ic input/csv/lookup_tables/lt_artifacts.csv`
+  - `py bk_sw_tools.py -ic input/csv/lookup_tables/lt_artifacts.csv`
 
 ## Other sql scripts
 `python bk_sw_tools.py --executesql input/sql`
