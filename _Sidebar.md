@@ -1,13 +1,11 @@
-[Download](https://github.com/SunnysideAaron/bk_sw_tools/releases)
+* [Download](https://github.com/SunnysideAaron/bk_sw_tools/releases)
+* [[Installation|Installation]]
+* [[Reports|Reports]]
 
-[[Installation|Installation]]
+* [[Settings|Settings]]
 
-[[Reports|Reports]]
+* [[Imports|Imports]]
 
-[[Settings|Settings]]
+* [[Database Dump to Excel|Database Dump to Excel]]
 
-[[Imports|Imports]]
-
-[[Database Dump to Excel|Database Dump to Excel]]
-
-[[Changelog|Changelog]]
+* [[Changelog|Changelog]]
