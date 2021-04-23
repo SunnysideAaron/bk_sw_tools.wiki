@@ -1,6 +1,6 @@
 ## Table of Contents  
 * [Raw SQL Reports](#Raw-SQL-Reports)
-* [[Report: Rune Management|Report:-Rune-Management]]
+* [[Rune Management|Rune-Management]]
 * [Speed Charts](#Speed-Charts)
 * [Unit Combat Speeds](#Unit-Combat-Speeds)
 * [Tier Lists](#Tier-Lists)
