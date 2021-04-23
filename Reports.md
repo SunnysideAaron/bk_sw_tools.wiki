@@ -1,9 +1,12 @@
 ## Table of Contents  
 * [Raw SQL Reports](#Raw-SQL-Reports)
 * [[Rune Management|Rune-Management]]
+* [[Speed Charts|Speed-Charts]]
 * [Speed Charts](#Speed-Charts)
+* [[Unit Combat Speeds|Unit-Combat-Speeds]]
 * [Unit Combat Speeds](#Unit-Combat-Speeds)
 * [Tier Lists](#Tier-Lists)
+* [[Artifact Management|Artifact-Management]]
 * [Artifact Management](#Artifact-Management)
 
 ## Raw SQL Reports
