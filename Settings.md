@@ -7,4 +7,4 @@
 1. Save your settings to the database.
     - `python bk_sw_tools.py --importxlsx input/settings/s_other.xlsx`
 
-s_artifacts.xlsx and s_tier_lists.xlsx work in a similar manner. For further information see [[Artifact Management|Reports#Artifact-Management]] and [[Tier Lists|Reports#tier-lists]]
+s_artifacts.xlsx and s_tier_lists.xlsx work in a similar manner. For further information see [[Artifact Management|Artifact-Management]] and [[Tier Lists|Reports#tier-lists]]
