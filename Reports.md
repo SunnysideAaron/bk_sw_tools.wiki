@@ -1,6 +1,5 @@
 ## Table of Contents  
 * [Raw SQL Reports](#Raw-SQL-Reports)
-* [Rune Management](#Rune-Management)
 * [[Report: Rune Management|Report:-Rune-Management]]
 * [Speed Charts](#Speed-Charts)
 * [Unit Combat Speeds](#Unit-Combat-Speeds)
@@ -25,9 +24,6 @@ Don't worry if you don't know how to write sql. Several have already been writte
 * rune_usage_trends_by_set.sql
 * rune_usage_trends_by_slot_246.sql
 * and others!
-
-## Rune Management
-
 
 ## Speed Charts
 If you want a deeper understanding of pvp speed tuning then you owe it to yourself to watch [How to Speed Tune + What are Ticks?](https://www.youtube.com/watch?v=4Tier_Tujwc&t=269s) by Xennial Gaming. Then check out the spreadsheet \bk_sw_tools-[version]\output\xlsx_reports\speed_charts.xlsx
