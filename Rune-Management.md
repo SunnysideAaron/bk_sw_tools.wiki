@@ -11,6 +11,8 @@ The inventory sheet is self explanatory. A quick little calculator can help you 
 
 ![gd](/images/rune_management_inventory_1.jpg)
 
+[[/images/rune_managemen_inventory_1.jpg]]
+
 ### quality sheet
 The quality sheet is written around the ideas originally posted on Reddit "[Rune Upgrading](https://old.reddit.com/r/summonerswar/comments/dm4vow/rune_upgrading/)" by ArchonMal. His [flowchart](https://i.imgur.com/QX3o3of.png) will also be helpful.
 
