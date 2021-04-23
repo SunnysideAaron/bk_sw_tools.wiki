@@ -9,6 +9,8 @@ Three sheets are included: [inventory](#inventory-sheet), [quality](#quality-she
 ### inventory sheet
 The inventory sheet is self explanatory. A quick little calculator can help you determine how many runes per slot, set, or set and slot to save. The other boxes will show you what kinds of runes you are using and where to either delete extras or focus on rolling more.
 
+![Rune Management - Inventory 1](rune-management-inventory-1.jpg)
+
 ### quality sheet
 The quality sheet is written around the ideas originally posted on Reddit "[Rune Upgrading](https://old.reddit.com/r/summonerswar/comments/dm4vow/rune_upgrading/)" by ArchonMal. His [flowchart](https://i.imgur.com/QX3o3of.png) will also be helpful.
 
