@@ -2,12 +2,9 @@
 * [Raw SQL Reports](#Raw-SQL-Reports)
 * [[Rune Management|Rune-Management]]
 * [[Speed Charts|Speed-Charts]]
-* [Speed Charts](#Speed-Charts)
 * [[Unit Combat Speeds|Unit-Combat-Speeds]]
-* [Unit Combat Speeds](#Unit-Combat-Speeds)
 * [Tier Lists](#Tier-Lists)
 * [[Artifact Management|Artifact-Management]]
-* [Artifact Management](#Artifact-Management)
 
 ## Raw SQL Reports
 The fastest way to get custom data pulls out of the database. Write a sql query, run a command, then get a spreadsheet file. 
@@ -27,12 +24,6 @@ Don't worry if you don't know how to write sql. Several have already been writte
 * rune_usage_trends_by_set.sql
 * rune_usage_trends_by_slot_246.sql
 * and others!
-
-## Speed Charts
-
-
-## Unit Combat Speeds
-
 
 ## Tier Lists
 Have you ever wanted to compare a tier list against your own unit box? A couple of tier lists have already been added. 
@@ -54,5 +45,3 @@ Adding new tier lists is easy and works similar to other [[settings|settings]].
 6. Turn off load_units column in s_tier_list.
 7. Save your data back to the database.
     - `python bk_sw_tools.py --importxlsx input/settings/s_tier_list.xlsx`
-
-## Artifact Management
