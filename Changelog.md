@@ -4,6 +4,7 @@ TBD version: TBD
 - added priority to missing_runes_and_artifacts.sql
 - updated help links in reports
 - added empty swex tables to initial db
+- added towers, flags, inventory, rta runes, rta artifacts, and rune crafting to swex tables
 
 2021-04-08 version: 1.0.0
 - Initial release
