@@ -2,8 +2,13 @@
 * [Download](https://github.com/SunnysideAaron/bk_sw_tools/releases)
 * [[Installation|Installation]]
 * [[Reports|Reports]]
-[[Settings|Settings]]
-[[Imports|Imports]]
+  * [[Raw SQL Reports|Reports#Raw-SQL-Reports]]
+  * [[Rune Management|Rune-Management]]
+  * [[Speed Charts|Speed-Charts]]
+  * [[Unit Combat Speeds|Unit-Combat-Speeds]]
+  * [[Tier Lists|Reports#Tier-Lists]]
+  * [[Artifact Management|Artifact-Management]]
+* [[Settings|Settings]]
+* [[Imports|Imports]]
 * [[Database Dump to Excel|Database Dump to Excel]]
-
 * [[Changelog|Changelog]]
