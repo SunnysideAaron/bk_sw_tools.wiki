@@ -5,6 +5,7 @@ TBD version: TBD
 - updated help links in reports
 - added empty swex tables to initial db
 - added towers, flags, inventory, rta runes, rta artifacts, and rune crafting to swex tables
+- fixed base speed of spectra in speed_charts.xlsx
 
 2021-04-08 version: 1.0.0
 - Initial release
