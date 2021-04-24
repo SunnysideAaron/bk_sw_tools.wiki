@@ -3,6 +3,7 @@
 * [Raw SQL Reports](#Raw-SQL-Reports)
 * [[Rune Management|Rune-Management]]
 * [[Speed Charts|Speed-Charts]]
+* [[Synergies|#Synergies]]
 * [Tier Lists](#Tier-Lists)
 * [[Unit Combat Speeds|Unit-Combat-Speeds]]
 
@@ -24,6 +25,13 @@ Don't worry if you don't know how to write sql. Several have already been writte
 * rune_usage_trends_by_set.sql
 * rune_usage_trends_by_slot_246.sql
 * and others!
+
+## Synergies
+These reports help show synergies between different units in your box. Listings for leader skills, buffers and damage dealers.
+- `python bk_sw_tools.py --script output/xlsx_reports/synergies_atk.py`
+- `python bk_sw_tools.py --script output/xlsx_reports/synergies_def.py`
+- `python bk_sw_tools.py --script output/xlsx_reports/synergies_spd.py`
+- `python bk_sw_tools.py --script output/xlsx_reports/synergies_cri_rate.py`
 
 ## Tier Lists
 Have you ever wanted to compare a tier list against your own unit box? A couple of tier lists have already been added. 
