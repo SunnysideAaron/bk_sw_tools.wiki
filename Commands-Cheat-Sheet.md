@@ -1,0 +1,13 @@
+- Launching (virtual environment)
+  - `venv\Scripts\activate.bat`
+- Reports
+  - Artifact Management
+    - Launch the web server
+      - `python bk_sw_tools.py -s website/server.py`
+    - [http://localhost:8080/artifact_filter](http://localhost:8080/artifact_filter)
+  - Raw SQL Reports
+  - Rune Management
+  - Tier Lists
+  - Unit Combat Speeds
+    - `python bk_sw_tools.py --script output/xlsx_reports/unit_combat_speeds.py`
+
