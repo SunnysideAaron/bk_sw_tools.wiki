@@ -18,6 +18,11 @@
     - `python bk_sw_tools.py --executesql output/sql/tier_list_monster_box.sql`
   - Rune Management
     - `python bk_sw_tools.py --script output/xlsx_reports/rune_management.py`
+  - Synergies
+    - `python bk_sw_tools.py --script output/xlsx_reports/synergies_atk.py`
+    - `python bk_sw_tools.py --script output/xlsx_reports/synergies_def.py`
+    - `python bk_sw_tools.py --script output/xlsx_reports/synergies_spd.py`
+    - `python bk_sw_tools.py --script output/xlsx_reports/synergies_cri_rate.py`
   - Unit Combat Speeds
     - `python bk_sw_tools.py --script output/xlsx_reports/unit_combat_speeds.py`
 - Settings
