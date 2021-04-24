@@ -17,6 +17,10 @@ The artifact management tool is a little different than the other tools because 
     - The artifact on the right is the currently equipped artifact.
 8. Work down the list of units until you find a unit the artifact is an upgrade for.
 
+[[/images/artifact_management_list.jpg]]
+
+[[/images/artifact_management_units_for_an_artifact.jpg]]
+
 There are three different artifact tier lists. They are set by managing \bk_sw_tools-[version]\input\settings\s_artifacts.xlsx. Similar to [[settings|settings]] and [Tier Lists](#Tier-Lists). A first pass has been attempted but they are sometimes incomplete or need work and should be adjusted per the users taste.
 
 - s_artifact_sub
