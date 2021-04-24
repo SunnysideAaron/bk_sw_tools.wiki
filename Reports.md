@@ -3,7 +3,7 @@
 * [Raw SQL Reports](#Raw-SQL-Reports)
 * [[Rune Management|Rune-Management]]
 * [[Speed Charts|Speed-Charts]]
-* [[Synergies|#Synergies]]
+* [Synergies](#Synergies)
 * [Tier Lists](#Tier-Lists)
 * [[Unit Combat Speeds|Unit-Combat-Speeds]]
 
