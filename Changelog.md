@@ -1,4 +1,7 @@
 TBD version: TBD
+- ?
+
+2021-04-24 version: 2.0.0
 - renamed bdt_unit_priority to s_unit_priority.
 - removed rta priority from joined total of priority since they use a different rune set.
 - added priority to missing_runes_and_artifacts.sql
