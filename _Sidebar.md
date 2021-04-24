@@ -10,5 +10,6 @@
   * [[Unit Combat Speeds|Unit-Combat-Speeds]]
 * [[Settings|Settings]]
 * [[Imports|Imports]]
+* [[Commands Cheat Sheet|Commands-Cheat-Sheet]]
 * [[Database Dump to Excel|Database Dump to Excel]]
 * [[Changelog|Changelog]]
