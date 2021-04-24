@@ -20,4 +20,6 @@
     - `python bk_sw_tools.py --script output/xlsx_reports/rune_management.py`
   - Unit Combat Speeds
     - `python bk_sw_tools.py --script output/xlsx_reports/unit_combat_speeds.py`
-
+- Settings
+  - `python bk_sw_tools.py --script input/settings/s_other.py`
+  - `python bk_sw_tools.py --importxlsx input/settings/s_other.xlsx`
