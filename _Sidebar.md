@@ -6,6 +6,7 @@
   * [[Raw SQL Reports|Reports#Raw-SQL-Reports]]
   * [[Rune Management|Rune-Management]]
   * [[Speed Charts|Speed-Charts]]
+  * [[Synergies|(Reports#Synergies]]
   * [[Tier Lists|Reports#Tier-Lists]]
   * [[Unit Combat Speeds|Unit-Combat-Speeds]]
 * [[Settings|Settings]]
