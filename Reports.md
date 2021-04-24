@@ -1,10 +1,10 @@
 ## Table of Contents  
+* [[Artifact Management|Artifact-Management]]
 * [Raw SQL Reports](#Raw-SQL-Reports)
 * [[Rune Management|Rune-Management]]
 * [[Speed Charts|Speed-Charts]]
-* [[Unit Combat Speeds|Unit-Combat-Speeds]]
 * [Tier Lists](#Tier-Lists)
-* [[Artifact Management|Artifact-Management]]
+* [[Unit Combat Speeds|Unit-Combat-Speeds]]
 
 ## Raw SQL Reports
 The fastest way to get custom data pulls out of the database. Write a sql query, run a command, then get a spreadsheet file. 
