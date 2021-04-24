@@ -6,8 +6,18 @@
       - `python bk_sw_tools.py -s website/server.py`
     - [http://localhost:8080/artifact_filter](http://localhost:8080/artifact_filter)
   - Raw SQL Reports
+    - `python bk_sw_tools.py --executesql output/sql/broken_sets.sql`
+    - `python bk_sw_tools.py --executesql output/sql/built_nat_3s_needing_skillups.sql`
+    - `python bk_sw_tools.py --executesql output/sql/high_spd_runes_by_set.sql`
+    - `python bk_sw_tools.py --executesql output/sql/missing_runes_and_artifacts.sql`
+    - `python bk_sw_tools.py --executesql output/sql/rune_inventory_by_set.sql`
+    - `python bk_sw_tools.py --executesql output/sql/rune_inventory_by_set_and_slot.sql`
+    - `python bk_sw_tools.py --executesql output/sql/rune_inventory_by_slot.sql`
+    - `python bk_sw_tools.py --executesql output/sql/rune_usage_trends_by_set.sql`
+    - `python bk_sw_tools.py --executesql output/sql/rune_usage_trends_by_slot_246.sql`
+    - `python bk_sw_tools.py --executesql output/sql/tier_list_monster_box.sql`
   - Rune Management
-  - Tier Lists
+    - `python bk_sw_tools.py --script output/xlsx_reports/rune_management.py`
   - Unit Combat Speeds
     - `python bk_sw_tools.py --script output/xlsx_reports/unit_combat_speeds.py`
 
