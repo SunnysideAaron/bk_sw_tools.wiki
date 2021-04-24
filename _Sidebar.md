@@ -12,5 +12,6 @@
 * [[Settings|Settings]]
 * [[Imports|Imports]]
 * [[Commands Cheat Sheet|Commands-Cheat-Sheet]]
-* [[Database Dump to Excel|Database Dump to Excel]]
+* [[Database Dump to Excel|Database-Dump-to-Excel]]
+* [[Development Notes|Development Notes]]
 * [[Changelog|Changelog]]
