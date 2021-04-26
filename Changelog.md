@@ -1,6 +1,9 @@
 TBD version: TBD
 - ?
 
+2021-04-26 version: 2.0.1
+- fixes to work on linux
+
 2021-04-24 version: 2.0.0
 - renamed bdt_unit_priority to s_unit_priority.
 - removed rta priority from joined total of priority since they use a different rune set.
