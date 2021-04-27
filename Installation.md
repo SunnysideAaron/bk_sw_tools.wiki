@@ -24,8 +24,8 @@
         1. `source venv/bin/activate`
         1. `pip install -r requirements.txt`
 1. Verify installation
-    1. WINDOWS: `python bk_sw_tools.py --help`
-    1. LINUX: `python3 bk_sw_tools.py --help`
+    - WINDOWS: `python bk_sw_tools.py --help`
+    - LINUX: `python3 bk_sw_tools.py --help`
 
 ## SWEX
 Most reports will need your SWEX data imported into the database. If you are already using the rune optimizer follow the same steps.
