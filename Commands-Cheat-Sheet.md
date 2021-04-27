@@ -1,5 +1,7 @@
 - Launching (virtual environment)
   - `venv\Scripts\activate.bat`
+- import SWEX
+  - `python bk_sw_tools.py --script input/import_swex.py`
 - Reports
   - Artifact Management
     - Launch the web server
